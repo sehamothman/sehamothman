@@ -3,5 +3,5 @@
 
 🔍 **Interested in:** Data Privacy & security of AI.
 
-💻 **Currently working on:**  Hybrid Key Exchange (QKD + PQC)
+💻 **Currently working on:**   Hybrid-QKD-PQC
 
